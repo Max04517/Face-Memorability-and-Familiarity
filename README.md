@@ -6,9 +6,9 @@ Download DataAnalysis.zip and extract it. The archive contains all three HTML re
 
 | Results | Open this report | Analyses included |
 |---|---|---|
-| Experiment 1 | [E1_ROC_Analysis_MC.html](./E1_ROC_Analysis_MC.html) | Effects of face memorability and perceptual familiarity on recognition. |
-| Experiment 2 | [E2_ROC_Analysis_MC.html](./E2_ROC_Analysis_MC.html) | Effects of face memorability and perceptual and conceptual familiarity on recognition. |
-| Experiments 1 and 2 combined | [E1E2_Pooled_Analysis.html](./E1E2_Pooled_Analysis.html) | Mixed ANOVAs comparing the unfamiliar and perceptually familiar conditions shared by both experiments, plus an internal meta-analysis of the memorability × familiarity interaction. |
+| Experiment 1 | `E1_ROC_Analysis_MC.html` | Effects of face memorability and perceptual familiarity on recognition. |
+| Experiment 2 | `E2_ROC_Analysis_MC.html` | Effects of face memorability and perceptual and conceptual familiarity on recognition. |
+| Experiments 1 and 2 combined |`E1E2_Pooled_Analysis.html` | Mixed ANOVAs comparing the unfamiliar and perceptually familiar conditions shared by both experiments, plus an internal meta-analysis of the memorability × familiarity interaction. |
 
 In either individual experiment report, go to **Descriptive statistics** for condition means, **Inferential analyses** for statistical tests, or **Figures** for plots. Both reports cover hit rates, false-alarm rates, response bias, discriminability, and z-ROC slopes.
 
@@ -36,11 +36,11 @@ This report uses the two familiarity conditions shared by both experiments (unfa
 
 | Figure | Experiment 1 | Experiment 2 |
 |---|---|---|
-| Hit rate and false-alarm rate | [E1_Figure_rates.pdf](./E1_Figure_rates.pdf) | [E2_Figure_rates.pdf](./E2_Figure_rates.pdf) |
-| Response bias | [E1_Figure_bias.pdf](./E1_Figure_bias.pdf) | [E2_Figure_bias.pdf](./E2_Figure_bias.pdf) |
-| Receiver operating characteristic (ROC) curves and discriminability | [E1_Figure_ROC.pdf](./E1_Figure_ROC.pdf) | [E2_Figure_ROC.pdf](./E2_Figure_ROC.pdf) |
+| Hit rate and false-alarm rate | `E1_Figure_rates.pdf` | `E2_Figure_rates.pdf` |
+| Response bias | `E1_Figure_bias.pdf` | `E2_Figure_bias.pdf` |
+| Receiver operating characteristic (ROC) curves and discriminability | `E1_Figure_ROC.pdf` | `E2_Figure_ROC.pdf` |
 
-[E1E2_Figure_interactions.pdf](./E1E2_Figure_interactions.pdf) shows the interaction estimates for each experiment and the pooled estimate.
+`E1E2_Figure_interactions.pdf` shows the interaction estimates for each experiment and the pooled estimate.
 
 ## Data and analysis code
 
